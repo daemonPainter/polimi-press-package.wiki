@@ -24,7 +24,7 @@ Sfortunatamente, è tuttora mantenuto e curato dall'autore, pertanto è disponib
 Minion Pro
 ----------
 
-Ideato da robert Slimbach nel 1990, è un tipo *serif* utilizzato largamente come corpo principale del testo e raramente come titolo o intestazione. Generalmente, è disponibile con le licenze Windows e quindi può essere utilizzato nei documenti.
+Ideato da robert Slimbach nel 1990, è un tipo *serif* utilizzato largamente come corpo principale del testo e raramente come titolo o intestazione. Generalmente, è disponibile con le licenze Adobe, ma sempre dietro l'acquisto di una licenza.
 
 Unvers LT Std 55
 ----------------
