@@ -9,6 +9,11 @@ Su cosa sto lavorando
 
 I temi presenti al momento sono sufficienti a sopravvivere. Sto modificando il tema della tesi magistrale affinché possa essere usato anche nella tesi triennale.
 
+Update 1 | 31/12/2017
+---------------------
+
+Il pacchetto Classic Thesis at DEIB di Emanuele Mason è stato aggiunto a questo repo. Da questo momento in poi, è possibile che subisca variazioni per aggiornarsi secondo i regolamenti d'istituto del DEIB. La versione originale sarà comunque disponibile presso il repo originale: https://github.com/Lordmzn/ClassicThesis-at-DEIB
+
 Su cosa avrò bisogno di aiuto
 -----------------------------
 
